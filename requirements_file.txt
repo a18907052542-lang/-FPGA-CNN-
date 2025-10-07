@@ -1,0 +1,18 @@
+# 基于FPGA的轻量级CNN加速器实验 - Python依赖包
+# FPGA-based Lightweight CNN Accelerator - Python Requirements
+
+# 核心科学计算库
+numpy>=1.19.0
+scipy>=1.5.0
+
+# 数据处理和分析
+pandas>=1.1.0
+
+# 可视化库
+matplotlib>=3.3.0
+seaborn>=0.11.0
+
+# 其他可选依赖（用于扩展功能）
+# tensorflow>=2.5.0  # 如果需要与真实模型对比
+# onnx>=1.9.0       # 如果需要模型转换
+# tqdm>=4.60.0      # 进度条显示
